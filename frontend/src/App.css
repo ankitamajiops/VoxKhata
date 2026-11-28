@@ -1,0 +1,509 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  background: #f5f7f5;
+  color: #172b25;
+}
+
+button, select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: white;
+  padding: 18px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e8eee9;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  background: #126b50;
+  color: white;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 23px;
+}
+
+.brand p {
+  margin: 3px 0 0;
+  font-size: 11px;
+  color: #718078;
+}
+
+.language {
+  padding: 10px;
+  border: 1px solid #dce6df;
+  border-radius: 10px;
+  background: white;
+  color: #126b50;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 35px 22px;
+}
+
+.welcome {
+  background: #e6f3eb;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  color: #398063;
+}
+
+.welcome h2 {
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.welcome p:last-child {
+  color: #61766a;
+  line-height: 1.7;
+}
+
+.voice-section {
+  margin: 25px 0;
+  padding: 35px 20px;
+  border-radius: 20px;
+  background: #ffffff;
+  text-align: center;
+  border: 1px solid #e8eee9;
+}
+
+.voice-circle {
+  margin: auto;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: #e5f3eb;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+}
+
+.voice-section h2 {
+  margin-bottom: 8px;
+}
+
+.voice-section p {
+  color: #718078;
+  font-size: 14px;
+}
+
+.mic-button {
+  background: #126b50;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 16px 32px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 14px;
+}
+
+.mic-button:hover {
+  background: #0b523c;
+}
+
+.voice-hint {
+  font-size: 12px !important;
+  margin-top: 15px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 32px 0 18px;
+}
+
+.section-heading h2 {
+  margin: 5px 0;
+  font-size: 21px;
+}
+
+.today {
+  background: #e5f3eb;
+  color: #126b50;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #e8eee9;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.stat-card span {
+  font-size: 22px;
+}
+
+.stat-card p {
+  font-size: 13px;
+  color: #718078;
+}
+
+.stat-card h3 {
+  font-size: 21px;
+  margin-bottom: 0;
+}
+
+.sales span, .positive {
+  color: #168354;
+}
+
+.expenses span, .negative {
+  color: #d56b48;
+}
+
+.profit span {
+  color: #347bc4;
+}
+
+.pending span {
+  color: #d39a35;
+}
+
+.transactions {
+  background: white;
+  padding: 22px;
+  border-radius: 18px;
+  border: 1px solid #e8eee9;
+}
+
+.view-button {
+  background: transparent;
+  border: none;
+  color: #126b50;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.transaction-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid #edf1ed;
+}
+
+.transaction-row:last-child {
+  border-bottom: none;
+}
+
+.transaction-icon {
+  background: #e9f4ed;
+  color: #126b50;
+  border-radius: 12px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+}
+
+.transaction-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.transaction-info span {
+  font-size: 12px;
+  color: #849087;
+}
+
+footer {
+  text-align: center;
+  padding: 35px 0 10px;
+  color: #819087;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .header {
+    padding: 15px;
+  }
+
+  .brand h1 {
+    font-size: 19px;
+  }
+
+  .brand p {
+    font-size: 9px;
+  }
+
+  .container {
+    padding: 20px 14px;
+  }
+
+  .welcome {
+    padding: 22px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 15px;
+  }
+
+  .stat-card h3 {
+    font-size: 18px;
+  }
+
+  .transactions {
+    padding: 15px;
+  }
+
+  .transaction-row {
+    gap: 9px;
+    font-size: 12px;
+  }
+}
+
+
+.manual-entry {
+  margin-top: 25px;
+  padding-top: 18px;
+  border-top: 1px solid #e8eee9;
+}
+
+.manual-entry input {
+  width: 100%;
+  max-width: 450px;
+  padding: 13px;
+  border: 1px solid #dce6df;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.transaction-preview {
+  margin: 22px auto 0;
+  padding: 20px;
+  max-width: 450px;
+  background: #f0f7f2;
+  border: 1px solid #dcebe0;
+  border-radius: 14px;
+  text-align: left;
+}
+
+.transaction-preview h3 {
+  margin-top: 0;
+}
+
+.mic-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+
+.transaction-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.transaction-actions button {
+  border: 1px solid #dce6df;
+  background: white;
+  color: #126b50;
+  padding: 7px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.transaction-actions button:hover {
+  background: #e6f3eb;
+}
+
+@media (max-width: 500px) {
+  .transaction-actions {
+    flex-direction: column;
+  }
+}
+
+/* Mobile Responsiveness */
+
+@media (max-width: 768px) {
+  .dashboard,
+  .main-content {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 14px;
+    min-width: 0;
+  }
+
+  .section-heading {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .section-heading button {
+    width: 100%;
+  }
+
+  .transactions {
+    overflow-x: hidden;
+  }
+
+  .transaction-row {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 0;
+  }
+
+  .transaction-info {
+    flex: 1;
+    min-width: 120px;
+  }
+
+  .transaction-actions {
+    width: 100%;
+    display: flex;
+    gap: 8px;
+  }
+
+  .transaction-actions button {
+    flex: 1;
+  }
+
+  .chart-section {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  input,
+  select,
+  textarea {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+
+/* VoxKhata UI Polish */
+
+.stat-card,
+.transactions,
+.voice-section,
+.welcome {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(18, 107, 80, 0.08);
+}
+
+.transactions,
+.voice-section {
+  box-shadow: 0 4px 18px rgba(23, 43, 37, 0.035);
+}
+
+button {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #126b50;
+  box-shadow: 0 0 0 3px rgba(18, 107, 80, 0.10);
+}
+
+.mic-button {
+  box-shadow: 0 5px 14px rgba(18, 107, 80, 0.18);
+}
+
+.mic-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(18, 107, 80, 0.22);
+}
+
+.transaction-actions button:hover {
+  border-color: #126b50;
+}
+
+.transaction-preview {
+  box-shadow: 0 4px 14px rgba(18, 107, 80, 0.06);
+}
