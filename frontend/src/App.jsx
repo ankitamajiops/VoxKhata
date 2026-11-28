@@ -13,6 +13,7 @@ import {
 } from "recharts";
 import "./App.css";
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 const initialTransactions = [
   { id: 1, title: "Vegetable Sales", type: "Sale", amount: 2500 },
   { id: 2, title: "Fresh Stock Purchase", type: "Expense", amount: 800 },
@@ -47,7 +48,7 @@ const [loading, setLoading] = useState(true);
   useEffect(() => {
   async function loadTransactions() {
     try {
-      const response = await fetch("http://localhost:5000/api/transactions");
+      const response = await fetch(`${API_URL}/api/transactions`)
 
       if (!response.ok) {
         throw new Error("Could not load transactions");
@@ -56,7 +57,7 @@ const [loading, setLoading] = useState(true);
       const data = await response.json();
       setTransactions(data);
 
-      const summaryResponse = await fetch("http://localhost:5000/api/summary");
+      const summaryResponse = await fetch(`${API_URL}/api/summary`);
 
 if (!summaryResponse.ok) {
   throw new Error("Could not load summary");
@@ -359,7 +360,7 @@ function startListening() {
   setSaving(true);
 
   try {
-    const response = await fetch("http://localhost:5000/api/transactions", {
+    const response = await fetch(`${API_URL}/api/transactions`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -409,7 +410,7 @@ async function editTransaction(transaction) {
 
   try {
     const response = await fetch(
-      `http://localhost:5000/api/transactions/${transaction.id}`,
+      `${API_URL}/api/transactions/${transaction.id}`,
       {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
@@ -446,7 +447,7 @@ async function deleteTransaction(id) {
 
   try {
     const response = await fetch(
-      `http://localhost:5000/api/transactions/${id}`,
+      `${API_URL}/api/transactions/${id}`,
       { method: "DELETE" }
     );
 
